@@ -1,0 +1,21 @@
+node_modules/
+dist/
+dist-server/
+*.local
+
+# Secrets — never commit these
+jira_token
+jira_token*
+*.token
+secrets/
+
+# TypeScript incremental build metadata
+*.tsbuildinfo
+.run/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+.DS_Store
+coverage/
+.tsbuildinfo

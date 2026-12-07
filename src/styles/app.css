@@ -1,0 +1,252 @@
+/* Application-level tweaks on top of PatternFly 6 tokens. */
+
+.app-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--pf-t--global--spacer--sm, 0.5rem);
+  font-family: var(--pf-t--global--font--family--heading, inherit);
+  font-size: var(--pf-t--global--font--size--heading--h3, 1.125rem);
+  font-weight: var(--pf-t--global--font--weight--heading--bold, 600);
+  color: var(--pf-t--global--text--color--regular);
+  white-space: nowrap;
+}
+
+.app-brand__icon {
+  color: var(--pf-t--global--icon--color--brand--default, currentColor);
+  font-size: 1.5em;
+}
+
+.app-masthead-actions {
+  margin-inline-start: auto;
+}
+
+.app-meta-row {
+  margin-block-start: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-muted {
+  color: var(--pf-t--global--text--color--subtle);
+}
+
+.app-stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+}
+
+.app-stat__value {
+  font-size: var(--pf-t--global--font--size--4xl, 2.25rem);
+  font-weight: var(--pf-t--global--font--weight--body--bold, 700);
+  line-height: 1.1;
+  color: var(--pf-t--global--text--color--regular);
+}
+
+.app-stat--danger .app-stat__value {
+  color: var(--pf-t--global--icon--color--status--danger--default, #c9190b);
+}
+
+.app-stat--warning .app-stat__value {
+  color: var(--pf-t--global--icon--color--status--warning--default, #f0ab00);
+}
+
+.app-stat--success .app-stat__value {
+  color: var(--pf-t--global--icon--color--status--success--default, #3e8635);
+}
+
+.app-stat--active {
+  outline: 2px solid var(--pf-t--global--border--color--brand--default, #0066cc);
+  outline-offset: 1px;
+}
+
+.app-stat__label {
+  font-weight: var(--pf-t--global--font--weight--body--bold, 600);
+  color: var(--pf-t--global--text--color--regular);
+}
+
+.app-stat__hint {
+  font-size: var(--pf-t--global--font--size--sm, 0.875rem);
+  color: var(--pf-t--global--text--color--subtle);
+}
+
+.app-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-breakdown__row {
+  display: grid;
+  grid-template-columns: 7rem 1fr 2.5rem;
+  gap: var(--pf-t--global--spacer--sm, 0.5rem);
+  align-items: center;
+}
+
+.app-breakdown__row--interactive {
+  cursor: pointer;
+  border-radius: var(--pf-t--global--border--radius--small, 4px);
+  margin-inline: calc(-1 * var(--pf-t--global--spacer--xs, 0.25rem));
+  padding-inline: var(--pf-t--global--spacer--xs, 0.25rem);
+}
+
+.app-breakdown__row--interactive:hover {
+  background-color: var(--pf-t--global--background--color--secondary--hover, rgba(0, 0, 0, 0.05));
+}
+
+.app-breakdown__row--interactive.is-active {
+  outline: 2px solid var(--pf-t--global--border--color--brand--default, #0066cc);
+  outline-offset: 1px;
+}
+
+.app-chip-button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 999px;
+}
+
+.app-chip-button:hover {
+  opacity: 0.8;
+}
+
+.app-chip-button.is-active {
+  outline: 2px solid var(--pf-t--global--border--color--brand--default, #0066cc);
+  outline-offset: 2px;
+}
+
+.app-active-filter {
+  margin-block-end: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-breakdown__count {
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  font-weight: var(--pf-t--global--font--weight--body--bold, 600);
+}
+
+.app-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+  margin-block-end: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-jql {
+  display: block;
+  overflow-x: auto;
+  font-family: var(--pf-t--global--font--family--mono, monospace);
+  font-size: var(--pf-t--global--font--size--sm, 0.875rem);
+  line-height: 1.45;
+  white-space: pre-wrap;
+  padding: var(--pf-t--global--spacer--sm, 0.5rem);
+  border-radius: var(--pf-t--global--border--radius--small, 4px);
+  background-color: var(--pf-t--global--background--color--secondary--default, #f0f0f0);
+  margin-block: 0 var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-issue-summary {
+  overflow-wrap: anywhere;
+}
+
+.app-issue-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+  margin-block-start: var(--pf-t--global--spacer--xs, 0.25rem);
+}
+
+.app-govcloud-intel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+  margin-block-start: var(--pf-t--global--spacer--xs, 0.25rem);
+}
+
+.app-govcloud-tooltip {
+  display: grid;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+  max-inline-size: 32rem;
+  overflow-wrap: anywhere;
+}
+
+.app-deep-scan {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pf-t--global--spacer--xs, 0.25rem);
+  margin-block-start: var(--pf-t--global--spacer--xs, 0.25rem);
+}
+
+.app-deep-scan-filter {
+  margin-block: var(--pf-t--global--spacer--sm, 0.5rem);
+  max-inline-size: 18rem;
+}
+
+.app-deep-scan-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--sm, 0.5rem);
+  margin-block: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-deep-scan-origin {
+  margin-block-start: 2px;
+  font-size: var(--pf-t--global--font--size--xs, 0.75rem);
+}
+
+.app-deep-scan-table {
+  max-height: 55vh;
+  overflow: auto;
+  margin-block-start: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-deep-scan-packages {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--pf-t--global--font--size--sm, 0.875rem);
+}
+
+.app-query-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pf-t--global--spacer--sm, 0.5rem);
+  align-items: center;
+  margin-block-end: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-query-input {
+  flex: 1 1 24rem;
+  font-family: var(--pf-t--global--font--family--mono, monospace);
+}
+
+.app-filter-input {
+  width: 100%;
+}
+
+.app-filter-row {
+  margin-block-start: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-version-select {
+  min-width: 12rem;
+}
+
+.app-component-toggle {
+  min-width: 14rem;
+}
+
+.app-project-toggle {
+  min-width: 14rem;
+}
+
+.app-table-hint {
+  display: block;
+  margin-block-start: var(--pf-t--global--spacer--sm, 0.5rem);
+}
+
+.app-results-summary {
+  margin-block-end: var(--pf-t--global--spacer--md, 1rem);
+}
